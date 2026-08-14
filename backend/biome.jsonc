@@ -1,0 +1,15 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.1.2/schema.json",
+	"javascript": {
+		"formatter": {
+			"indentStyle": "space",
+			"indentWidth": 2,
+			"lineWidth": 100,
+			"quoteStyle": "single", // Aspas simples
+			"semicolons": "asNeeded" // Sem ponto e vírgula
+		},
+		"parser": {
+			"unsafeParameterDecoratorsEnabled": true
+		}
+	}
+}
