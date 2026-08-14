@@ -1,0 +1,15 @@
+import { gql } from '@apollo/client'
+
+export const CATEGORIES = gql`
+	query Categories {
+		categories {
+			id
+			name
+			description
+			color
+			icon
+			createdAt
+			updatedAt
+		}
+	}
+`
